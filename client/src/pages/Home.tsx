@@ -229,9 +229,9 @@ export default function Home() {
   useScrollReveal();
 
   const benefits = [
-    { icon: <ImageIcon size={22} />, title: "AIで画像を作る方法", desc: "動画 約9分＋テンプレ8種類" },
-    { icon: <Share2 size={22} />, title: "AIでSNS投稿を作る方法", desc: "動画 約9分＋テンプレ9種類" },
-    { icon: <MessageCircle size={22} />, title: "AIで公式LINE集客を\n整える方法", desc: "動画 約9分＋テンプレ9種類" },
+    { icon: <ImageIcon size={22} />, title: "AIで画像を作る方法", desc: "動画 約11分＋テンプレ8種類" },
+    { icon: <Share2 size={22} />, title: "AIでSNS投稿を作る方法", desc: "動画 約10分＋テンプレ9種類" },
+    { icon: <MessageCircle size={22} />, title: "AIで公式LINE集客を\n整える方法", desc: "動画 約8分＋テンプレ9種類" },
   ];
 
   const features = [
@@ -245,7 +245,7 @@ export default function Home() {
 
   const faqs = [
     { q: "本当に無料ですか？", a: "はい、動画3本もテンプレート集も完全無料です。登録後に有料コミュニティ「AIあそ部」のご案内をする場合がありますが、参加は完全に任意です。" },
-    { q: "動画の長さはどのくらい？", a: "各動画は約9分です。スマホでも見やすい長さに調整しています。" },
+    { q: "動画の長さはどのくらい？", a: "特典1が約11分、特典2が約10分、特典3が約8分です。スマホでも見やすい長さに調整しています。" },
     { q: "初心者でも大丈夫ですか？", a: "はい、完全初心者向けに作っています。専門用語は最小限、コピペで試せるテンプレートを多用しています。" },
     { q: "どんなAIツールを使いますか？", a: "主にChatGPTとManus（無料）を使用します。有料ツールは必須ではありません。" },
     { q: "しつこい配信はありますか？", a: "ありません。自分のペースで進められる設計です。いつでもブロック・配信停止できます。" },
@@ -438,7 +438,7 @@ export default function Home() {
                 icon: <ImageIcon size={22} />,
                 badge: "特典 1",
                 title: "AIで画像を作る方法",
-                desc: "動画 約9分＋テンプレ8種類",
+                desc: "動画 約11分＋テンプレ8種類",
                 details: [
                   "無料でAI画像を大量に試す方法",
                   "SNS投稿用・告知バナーの作り方",
@@ -450,7 +450,7 @@ export default function Home() {
                 icon: <Share2 size={22} />,
                 badge: "特典 2",
                 title: "AIでSNS投稿を作る方法",
-                desc: "動画 約9分＋テンプレ9種類",
+                desc: "動画 約10分＋テンプレ9種類",
                 details: [
                   "自分らしいAI投稿術",
                   "投稿作成に必要な5つの情報",
@@ -462,7 +462,7 @@ export default function Home() {
                 icon: <MessageCircle size={22} />,
                 badge: "特典 3",
                 title: "AIで公式LINE集客を整える方法",
-                desc: "動画 約9分＋テンプレ9種類",
+                desc: "動画 約8分＋テンプレ9種類",
                 details: [
                   "公式LINE集客の全体図とAI活用",
                   "登録あいさつ〜ステップ配信の設計",
@@ -514,7 +514,7 @@ export default function Home() {
             <p className="text-white font-bold text-sm mb-3">特典の総量</p>
             <div className="grid grid-cols-3 gap-4">
               {[
-                { num: "3", label: "動画\n合計約27分" },
+                { num: "3", label: "動画\n合計約29分" },
                 { num: "26", label: "種類の\nテンプレート" },
                 { num: "4", label: "ページの\nNotion公開" },
               ].map((s, i) => (
